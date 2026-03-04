@@ -1,0 +1,12 @@
+template_name: reddit_link
+platform: reddit
+post_type: link
+description: Reddit link post template
+
+structure:
+  title: >
+    {name} - {one_liner}
+  url: "{source_url}"
+
+variables:
+  source_url: "URL to submit"

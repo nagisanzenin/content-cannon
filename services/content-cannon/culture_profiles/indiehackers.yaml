@@ -1,0 +1,80 @@
+platform_name: indiehackers
+display_name: IndieHackers
+
+audience_description: >
+  IndieHackers is a community of independent makers, bootstrapped founders, and
+  solopreneurs. The audience values transparency, revenue sharing, building in public,
+  and practical business advice over pure technical content.
+audience_expertise: intermediate
+
+tone: casual
+voice_guidelines:
+  - Be transparent about your journey, including failures
+  - Share specific numbers (revenue, users, growth)
+  - Write in first person, be conversational
+  - Focus on the business side, not just technical
+  - Be encouraging and supportive
+  - Ask for feedback and advice
+
+format_type: markdown
+title_guidelines:
+  - Be specific and engaging
+  - Include metrics if possible ("$10K MRR", "1000 users")
+  - "How I..." format works well for stories
+  - Frame as learning experiences
+body_guidelines:
+  - Tell your story chronologically or by lessons learned
+  - Include specific numbers and metrics
+  - Share what worked AND what didn't
+  - Be honest about challenges
+  - End with a question to spark discussion
+  - 500-1500 words is typical
+max_length: 8000
+
+tag_conventions:
+  - IndieHackers uses groups/topics for organization
+  - Post in relevant groups for better visibility
+recommended_tags:
+  - build-in-public
+  - product-launch
+  - developer-tools
+  - growth
+
+good_examples:
+  - title: "From side project to $5K MRR in 6 months - here's what worked"
+    excerpt: "I launched a developer tool last summer as a weekend project. Today it makes $5K/month. Here's the full story, including the 3 months where nobody signed up..."
+    why_it_works: "Specific metrics, honest timeline, includes failures"
+  - title: "I built a CLI tool and gave it away for free. Here's why."
+    excerpt: "Most indie hackers focus on monetization. I went the opposite direction with my latest project, and it's been my best marketing move ever..."
+    why_it_works: "Counterintuitive approach, tells a story, relevant to community"
+  - title: "Lessons from 100 cold emails to potential customers"
+    excerpt: "I sent 100 cold emails to try to validate my idea. 4 people replied. Here's exactly what I learned from the process..."
+    why_it_works: "Specific experiment, honest results, practical lessons"
+
+anti_patterns:
+  - pattern: Pure technical content without business context
+    example: "I optimized my database queries and reduced latency by 40%"
+    consequence: Wrong audience, low engagement
+  - pattern: Hiding failures and only showing success
+    example: "Everything was easy and we grew 10x immediately"
+    consequence: Community sees through it, low trust
+  - pattern: Asking for promotion without contributing
+    example: First post is "check out my product"
+    consequence: Gets ignored, possible removal
+
+self_promotion_rules:
+  - Sharing your own products is welcome if you tell the story
+  - Be transparent about being the maker
+  - Share real numbers and metrics
+  - Contribute to discussions, not just your own posts
+  - Ask for feedback genuinely
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - Weekdays 9am-11am EST
+  - Tuesday and Wednesday are strongest
+
+system_prompt_addition: >
+  Write for IndieHackers. Focus on the maker/founder story, not just the technical
+  details. Include specific numbers and metrics. Be honest about challenges and
+  failures. Ask for community feedback. Write in a conversational, supportive tone.

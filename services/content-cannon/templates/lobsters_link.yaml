@@ -1,0 +1,13 @@
+template_name: lobsters_link
+platform: lobsters
+description: Lobsters link submission template
+
+structure:
+  title: "{factual_title}"
+  url: "{source_url}"
+  tags: "{relevant_tags}"
+
+variables:
+  factual_title: "Technical, descriptive title"
+  source_url: "URL to submit"
+  relevant_tags: "1-3 Lobsters tags"

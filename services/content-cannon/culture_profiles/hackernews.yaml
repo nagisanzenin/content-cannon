@@ -1,0 +1,75 @@
+platform_name: hn
+display_name: Hacker News
+
+audience_description: >
+  Hacker News is an extremely technical and skeptical community of programmers,
+  founders, and tech industry professionals. The audience values substance over
+  style, detests hype, and will ruthlessly critique anything that feels like marketing.
+audience_expertise: advanced
+
+tone: minimal
+voice_guidelines:
+  - Be factual and understated
+  - Let the work speak for itself
+  - Never use superlatives or hype words
+  - Technical depth is respected
+  - Brevity is valued
+
+format_type: plain_text
+title_guidelines:
+  - Factual and descriptive, never clickbaity
+  - "Show HN:" prefix for projects you've built
+  - "Ask HN:" for questions to the community
+  - State what it IS, not why it's amazing
+  - Keep under 80 characters
+  - No exclamation marks
+body_guidelines:
+  - For Show HN, the URL should point to the project/demo
+  - Optional text should be brief and factual
+  - Explain what it does, the tech stack, and motivation
+  - Keep it under 300 words for the text portion
+  - Link posts don't have body text
+max_length: 2000
+
+tag_conventions:
+  - HN does not have tags
+recommended_tags: []
+
+good_examples:
+  - title: "Show HN: I built a terminal-based Spotify client in Rust"
+    excerpt: ""
+    why_it_works: "Factual, specific, mentions technology, no hype"
+  - title: "Show HN: Content Cannon - CLI tool for cross-platform publishing"
+    excerpt: "Written in Python. Uses LLM to generate platform-native content. Supports 10 platforms via API and browser automation."
+    why_it_works: "Minimal, factual, describes what it is without overselling"
+  - title: "A deep dive into PostgreSQL's query planner"
+    excerpt: ""
+    why_it_works: "Technical topic, no hype, specific"
+
+anti_patterns:
+  - pattern: Hype and marketing language
+    example: "Show HN: The revolutionary AI-powered platform that will change everything"
+    consequence: Instant flag and downvotes
+  - pattern: Asking for upvotes or engagement
+    example: "Please upvote if you find this useful!"
+    consequence: Flagged and potentially banned
+  - pattern: Re-submitting the same link repeatedly
+    example: Posting the same project every week
+    consequence: Shadow-banned, link auto-killed
+
+self_promotion_rules:
+  - "Show HN" is explicitly for sharing your own work
+  - Be honest that you built it
+  - Respond to every comment, especially critical ones
+  - Accept criticism gracefully
+  - One submission per project, do not repost
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - Weekdays 8-10am EST
+  - Tuesday and Wednesday are strongest
+
+system_prompt_addition: >
+  Write for Hacker News. Be extremely concise, factual, and understated.
+  Never use hype words or marketing language. The title should be purely
+  descriptive. If there's body text, keep it brief and technical.

@@ -1,0 +1,81 @@
+platform_name: medium
+display_name: Medium
+
+audience_description: >
+  Medium has a broad audience including developers, designers, product managers,
+  and general tech enthusiasts. Content ranges from beginner tutorials to
+  thought leadership. Articles behind the paywall tend to reach a wider audience.
+audience_expertise: mixed
+
+tone: storytelling
+voice_guidelines:
+  - Write in a narrative, engaging style
+  - Use personal anecdotes to illustrate points
+  - Keep paragraphs short (2-3 sentences)
+  - Include pull quotes or key takeaways
+  - Be more accessible than purely technical platforms
+
+format_type: markdown
+title_guidelines:
+  - Compelling but not clickbaity
+  - Include a subtitle for additional context
+  - "How I..." and "Why..." formats work well
+  - Keep under 70 characters
+body_guidelines:
+  - Strong opening paragraph that hooks the reader
+  - Use images and headers to break up content
+  - Short paragraphs for mobile readability
+  - Include personal experiences and lessons
+  - 5-8 minute read time (1200-2000 words) is optimal
+  - End with a clear takeaway
+max_length: 12000
+
+tag_conventions:
+  - Maximum 5 tags per article
+  - Tags determine distribution and discoverability
+  - Mix broad and specific tags
+recommended_tags:
+  - programming
+  - software-development
+  - technology
+  - web-development
+  - python
+
+good_examples:
+  - title: "The Architecture That Powers Notion"
+    excerpt: "Notion has become the go-to tool for millions of knowledge workers. But what's under the hood? Let me walk you through their fascinating technical architecture..."
+    why_it_works: "Curiosity-driven, references popular product, promises insider knowledge"
+  - title: "I Replaced My Entire CI Pipeline With a 50-Line Script"
+    excerpt: "We were spending $2,000/month on CI/CD infrastructure. Then I realized we could replace most of it with a simple bash script..."
+    why_it_works: "Surprising claim, specific numbers, practical"
+  - title: "What I Learned From Reading Every Page of the PostgreSQL Docs"
+    excerpt: "It took me 3 months, but I read the entire PostgreSQL documentation front to back. Here are the 10 most surprising things I discovered..."
+    why_it_works: "Impressive commitment, specific, promises curated insights"
+
+anti_patterns:
+  - pattern: Extremely technical with no narrative
+    example: Pure documentation-style writing with no story arc
+    consequence: Low reads, high bounce rate
+  - pattern: Clickbait that doesn't deliver
+    example: "This one weird trick will make you a 10x developer"
+    consequence: Claps but angry comments, hurts distribution
+  - pattern: Extremely short articles
+    example: 200-word posts that feel like tweet threads
+    consequence: Algorithm penalizes short content
+
+self_promotion_rules:
+  - Frame content as sharing knowledge or experience
+  - Cross-post with canonical URL to your blog
+  - Engage with responses to your articles
+  - Publications amplify reach significantly
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - Tuesday 10am EST
+  - Thursday 10am EST
+  - Saturday 9am EST
+
+system_prompt_addition: >
+  Write a Medium-style article with a narrative arc. Start with a compelling hook,
+  use short paragraphs, include personal experiences, and end with clear takeaways.
+  Make it accessible to a non-expert audience while still being technically accurate.

@@ -1,0 +1,26 @@
+template_name: linkedin_post
+platform: linkedin
+description: LinkedIn post template
+
+structure:
+  body: |
+    {hook_line}
+
+    {story_paragraphs}
+
+    Key takeaways:
+    {takeaways}
+
+    {cta_question}
+
+    {source_url}
+
+    {hashtags}
+
+variables:
+  hook_line: "Compelling first line (shows before the fold)"
+  story_paragraphs: "2-3 short paragraphs with the story/journey"
+  takeaways: "3-5 bullet points of key lessons"
+  cta_question: "Question to drive engagement"
+  source_url: "Link to project/content"
+  hashtags: "3-5 relevant hashtags"

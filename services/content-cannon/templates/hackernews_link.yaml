@@ -1,0 +1,11 @@
+template_name: hackernews_link
+platform: hn
+description: Hacker News link submission template
+
+structure:
+  title: "{factual_title}"
+  url: "{source_url}"
+
+variables:
+  factual_title: "Factual, descriptive title (no hype)"
+  source_url: "URL to submit"

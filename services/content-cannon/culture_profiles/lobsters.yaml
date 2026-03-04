@@ -1,0 +1,79 @@
+platform_name: lobsters
+display_name: Lobsters
+
+audience_description: >
+  Lobsters is a small, invite-only community of highly technical programmers.
+  The audience is similar to Hacker News but even more focused on technical
+  depth and quality. Self-promotion is more restricted than HN.
+audience_expertise: advanced
+
+tone: technical
+voice_guidelines:
+  - Be extremely technical and precise
+  - Avoid any marketing language
+  - Focus on technical merits
+  - Be prepared for deep technical questions
+  - Brevity and substance are paramount
+
+format_type: plain_text
+title_guidelines:
+  - Purely descriptive, factual titles
+  - Include the technology or domain
+  - Never use hype language
+  - Keep concise and informative
+body_guidelines:
+  - Link submissions are preferred over text posts
+  - If adding context, keep it brief and technical
+  - Focus on what's technically interesting
+  - Reference relevant prior art
+max_length: 2000
+
+tag_conventions:
+  - Lobsters has a fixed set of tags (e.g., programming, rust, python)
+  - Choose the most relevant 1-3 tags
+  - Tags are required for submission
+recommended_tags:
+  - programming
+  - python
+  - rust
+  - web
+  - linux
+  - devops
+
+good_examples:
+  - title: "A new approach to memory-safe systems programming in Rust"
+    excerpt: ""
+    why_it_works: "Technical, specific, describes the content accurately"
+  - title: "Implementing a B-tree from scratch in C"
+    excerpt: ""
+    why_it_works: "Technical depth implied, specific data structure, specific language"
+  - title: "Why we switched from Kubernetes to Nomad"
+    excerpt: ""
+    why_it_works: "Experience-based, specific technologies, implies technical comparison"
+
+anti_patterns:
+  - pattern: Self-promotional content
+    example: "Check out my new SaaS product!"
+    consequence: Flagged, downvoted, possible account revocation
+  - pattern: Hype-driven titles
+    example: "This framework will change how you think about X"
+    consequence: Immediate downvotes
+  - pattern: Low-effort content
+    example: "10 JavaScript tips" style listicles
+    consequence: Not what the community is looking for
+
+self_promotion_rules:
+  - Self-promotion is highly restricted
+  - Must be genuinely interesting technically
+  - Use the "authored by submitter" flag
+  - One submission, no reposting
+  - Engage with technical questions in depth
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - Weekdays 9am-12pm EST
+
+system_prompt_addition: >
+  Write for Lobsters, an invite-only technical community. Be extremely concise,
+  technical, and factual. Zero marketing language. Focus on what's technically
+  interesting about the project.

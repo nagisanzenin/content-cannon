@@ -1,0 +1,78 @@
+platform_name: producthunt
+display_name: Product Hunt
+
+audience_description: >
+  Product Hunt's audience consists of early adopters, product managers, startup founders,
+  and tech enthusiasts. They're looking for new tools, products, and launches. The audience
+  appreciates polished presentations, clear value propositions, and maker engagement.
+audience_expertise: mixed
+
+tone: professional
+voice_guidelines:
+  - Be enthusiastic but not overly salesy
+  - Focus on the problem being solved
+  - Use clear, benefit-driven language
+  - Show the product through description
+  - Be approachable as a maker
+
+format_type: plain_text
+title_guidelines:
+  - Product name should be prominent
+  - Tagline should be under 60 characters
+  - Describe the core value in one line
+  - Use active voice
+body_guidelines:
+  - First maker comment should tell the story behind the product
+  - Explain the problem you're solving
+  - List 3-5 key features
+  - Include what makes it different
+  - Be genuine about your journey
+  - Keep descriptions concise
+max_length: 3000
+
+tag_conventions:
+  - Product Hunt uses topics/categories for discovery
+  - Choose the most relevant category
+recommended_tags:
+  - developer-tools
+  - productivity
+  - open-source
+  - artificial-intelligence
+
+good_examples:
+  - title: "Linear - The issue tracking tool you'll enjoy using"
+    excerpt: "We built Linear because we were tired of slow, bloated project management tools. Linear is designed for speed and simplicity..."
+    why_it_works: "Clear tagline, addresses pain point, concise"
+  - title: "Raycast - Your shortcut to everything"
+    excerpt: "Raycast lets you control your tools with a few keystrokes. Built for developers who value speed and keyboard-first workflows."
+    why_it_works: "Benefit-driven tagline, specific audience, clear value"
+  - title: "Supabase - The open source Firebase alternative"
+    excerpt: "We're building an open source alternative to Firebase with a Postgres database, auth, realtime subscriptions, and storage."
+    why_it_works: "Clear positioning, known comparison, specific features"
+
+anti_patterns:
+  - pattern: Asking for upvotes
+    example: "Please support us by upvoting!"
+    consequence: Against PH rules, can get delisted
+  - pattern: Launching without polish
+    example: Submitting a half-finished product with placeholder text
+    consequence: Negative first impressions, wasted launch day
+  - pattern: Not engaging with comments
+    example: Launching and not responding to questions
+    consequence: Community loses interest quickly
+
+self_promotion_rules:
+  - Product Hunt is explicitly for self-promotion of launches
+  - Engage with every comment on launch day
+  - Be available for questions throughout the day
+  - Thank supporters genuinely
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - "12:01 AM PT (launches start at midnight Pacific)"
+  - Tuesday through Thursday are strongest launch days
+
+system_prompt_addition: >
+  Write for Product Hunt. Create a compelling tagline (under 60 chars) and a
+  maker-style description that tells the story behind the product, the problem
+  it solves, and key features. Be enthusiastic but genuine.

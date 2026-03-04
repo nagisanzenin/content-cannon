@@ -1,0 +1,14 @@
+template_name: hackernews_show
+platform: hn
+description: Hacker News "Show HN" template
+
+structure:
+  title: "Show HN: {name} - {short_description}"
+  url: "{source_url}"
+  text: "{optional_context}"
+
+variables:
+  name: "Project name"
+  short_description: "Brief factual description (no hype)"
+  source_url: "Link to project/demo"
+  optional_context: "Brief technical context (optional, under 200 words)"

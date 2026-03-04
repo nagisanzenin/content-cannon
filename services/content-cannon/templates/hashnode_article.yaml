@@ -1,0 +1,50 @@
+template_name: hashnode_article
+platform: hashnode
+description: Hashnode blog post template
+
+structure:
+  title: "{title}"
+  body: |
+    ## Introduction
+
+    {introduction}
+
+    ## The Problem
+
+    {problem_statement}
+
+    ## The Solution
+
+    {solution_description}
+
+    ## Key Features
+
+    {features_detailed}
+
+    ## How It Works
+
+    {how_it_works}
+
+    ## Getting Started
+
+    ```
+    {code_example}
+    ```
+
+    ## Conclusion
+
+    {conclusion}
+
+    ---
+    {canonical_note}
+
+variables:
+  title: "Descriptive technical title"
+  introduction: "Brief intro with context"
+  problem_statement: "The problem being solved"
+  solution_description: "How the solution works"
+  features_detailed: "Detailed feature descriptions"
+  how_it_works: "Technical explanation"
+  code_example: "Getting started code"
+  conclusion: "Summary and next steps"
+  canonical_note: "Originally published at..."

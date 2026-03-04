@@ -1,0 +1,81 @@
+platform_name: hashnode
+display_name: Hashnode
+
+audience_description: >
+  Hashnode is a developer blogging platform with a community of technical bloggers.
+  The audience expects in-depth technical articles, tutorials, and developer experiences.
+  Quality long-form content with code examples performs best.
+audience_expertise: intermediate
+
+tone: technical
+voice_guidelines:
+  - Write detailed, educational content
+  - Include real code examples with proper syntax highlighting
+  - Structure with clear sections and headings
+  - Reference official documentation where appropriate
+  - Be thorough but accessible
+
+format_type: markdown
+title_guidelines:
+  - Be specific and descriptive
+  - Include the technology name
+  - Format as "How to X with Y" or "Building X: A Complete Guide"
+  - Aim for 40-70 characters
+body_guidelines:
+  - Start with a brief introduction and motivation
+  - Use ## and ### headers for clear structure
+  - Include code blocks with language specification
+  - Add screenshots or diagrams where helpful
+  - Include a conclusion and next steps
+  - 1500-3000 words for comprehensive articles
+max_length: 20000
+
+tag_conventions:
+  - Use relevant technology tags
+  - Maximum 5 tags
+  - Tags help with discoverability
+recommended_tags:
+  - python
+  - javascript
+  - webdev
+  - tutorial
+  - programming
+  - devops
+
+good_examples:
+  - title: "Building a REST API with FastAPI and PostgreSQL"
+    excerpt: "In this tutorial, we'll build a production-ready REST API using FastAPI, SQLAlchemy, and PostgreSQL. We'll cover project setup, models, routes, and deployment..."
+    why_it_works: "Specific tech stack, promises completeness, practical"
+  - title: "How I Reduced My Docker Image Size by 90%"
+    excerpt: "Our Docker image was 1.2GB. After optimization, it's 120MB. Here's the step-by-step process I followed..."
+    why_it_works: "Specific numbers, practical result, clear narrative"
+  - title: "Understanding Python's GIL: Why Your Threads Aren't Parallel"
+    excerpt: "If you've ever been confused by Python's Global Interpreter Lock, you're not alone. Let me explain what it is, why it exists, and how to work around it..."
+    why_it_works: "Addresses common confusion, educational, clear explanation"
+
+anti_patterns:
+  - pattern: Very short low-effort posts
+    example: "Here's my new project. Check it out at github.com/..."
+    consequence: Low engagement, no visibility
+  - pattern: Content without code examples on a developer platform
+    example: Generic "why you should use X" without showing how
+    consequence: Perceived as low value
+  - pattern: Poorly formatted markdown
+    example: No headers, no code blocks, walls of text
+    consequence: Readers bounce immediately
+
+self_promotion_rules:
+  - Self-promotion through quality content is encouraged
+  - Use canonical URLs for cross-posted content
+  - Engage with comments on your articles
+  - Build a consistent publishing schedule
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - Monday 9am EST
+  - Wednesday 9am EST
+
+system_prompt_addition: >
+  Write a comprehensive technical blog post in markdown. Include code examples
+  with proper language tags. Use clear section headers. Aim for educational,
+  thorough content that a developer can follow along with.

@@ -1,0 +1,74 @@
+platform_name: twitter
+display_name: Twitter/X
+
+audience_description: >
+  Twitter's tech community includes developers, founders, VCs, and tech enthusiasts.
+  Content is fast-paced, concise, and optimized for sharing. Threads allow for
+  deeper content while maintaining the platform's snappy format.
+audience_expertise: mixed
+
+tone: casual
+voice_guidelines:
+  - Be concise and punchy
+  - Lead with the most interesting point (hook tweet)
+  - Use line breaks for readability
+  - Avoid hashtag stuffing (0-2 hashtags max)
+  - Show personality and authenticity
+  - Numbers and specifics perform well
+
+format_type: thread
+title_guidelines:
+  - No titles on Twitter, but the first tweet is the hook
+  - Start with a bold claim, question, or surprising fact
+  - Make the first tweet compelling enough to click "Show this thread"
+body_guidelines:
+  - First tweet is the hook (most important)
+  - Each tweet should stand alone but flow as a narrative
+  - Use emoji sparingly for visual structure
+  - End with a CTA (link, follow, retweet)
+  - 4-8 tweets is ideal thread length
+  - Each tweet under 280 characters
+max_length: 2240
+
+tag_conventions:
+  - Hashtags are optional and often avoided by experienced users
+  - 0-2 hashtags per tweet at most
+recommended_tags: []
+
+good_examples:
+  - title: "Thread hook tweet"
+    excerpt: "I just shipped a tool that turns any GitHub repo into platform-native content for 10 sites in under 5 minutes. Here's what I learned building it:"
+    why_it_works: "Specific numbers, clear value prop, promises a story"
+  - title: "Announcement tweet"
+    excerpt: "After 6 months of building in public, it's finally live. Content Cannon lets you distribute content across 10 platforms from your terminal."
+    why_it_works: "Shows journey, concise, specific"
+  - title: "Thread structure"
+    excerpt: "1/ The hardest part wasn't the code. It was understanding 10 different platform cultures well enough to generate native-feeling content."
+    why_it_works: "Numbered thread, insight-driven, relatable"
+
+anti_patterns:
+  - pattern: Too many hashtags
+    example: "#coding #programming #developer #tech #ai #ml #startup #buildinpublic #100DaysOfCode"
+    consequence: Looks spammy, reduces engagement
+  - pattern: Generic promotional content
+    example: "Check out our amazing new product! Link in bio!"
+    consequence: Gets ignored, hurts account reputation
+  - pattern: Threads that are just blog posts broken into tweets
+    example: "1/47 Let me tell you about microservices..."
+    consequence: People drop off, low engagement on later tweets
+
+self_promotion_rules:
+  - Self-promotion is normal on Twitter if you provide value
+  - Build an audience first, then promote
+  - Share insights from your building process
+  - Engage with replies
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - Weekdays 8-10am EST
+  - Weekdays 12-1pm EST
+
+system_prompt_addition: >
+  Write for Twitter. If the content needs more than 280 characters, create a thread.
+  The first tweet must be a compelling hook. Each tweet must be under 280 characters.
+  Be concise, punchy, and avoid hashtag stuffing.

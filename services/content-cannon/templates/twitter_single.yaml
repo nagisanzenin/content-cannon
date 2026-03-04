@@ -1,0 +1,10 @@
+template_name: twitter_single
+platform: twitter
+description: Single tweet template
+
+structure:
+  tweet: "{one_liner}\n\n{source_url}"
+
+variables:
+  one_liner: "Concise description (under 280 chars total)"
+  source_url: "Link to project/content"

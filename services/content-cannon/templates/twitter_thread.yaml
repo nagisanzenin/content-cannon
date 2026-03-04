@@ -1,0 +1,33 @@
+template_name: twitter_thread
+platform: twitter
+description: Twitter thread template (4-8 tweets)
+
+structure:
+  tweets:
+    - position: 1
+      role: hook
+      content: "{hook_tweet}"
+      note: "Most important tweet. Compelling claim or surprising fact."
+    - position: 2
+      role: context
+      content: "{context_tweet}"
+      note: "Explain what it is and why it matters."
+    - position: 3
+      role: features
+      content: "{features_tweet}"
+      note: "Key features or capabilities."
+    - position: 4
+      role: insight
+      content: "{insight_tweet}"
+      note: "A unique insight, lesson learned, or interesting detail."
+    - position: 5
+      role: cta
+      content: "{cta_tweet}"
+      note: "Call to action with link."
+
+variables:
+  hook_tweet: "Compelling opening (under 280 chars)"
+  context_tweet: "What it is and why (under 280 chars)"
+  features_tweet: "Key features (under 280 chars)"
+  insight_tweet: "Unique angle or lesson (under 280 chars)"
+  cta_tweet: "Link and call to action (under 280 chars)"

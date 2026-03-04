@@ -1,0 +1,22 @@
+template_name: producthunt_launch
+platform: producthunt
+description: Product Hunt launch prep template
+
+structure:
+  name: "{product_name}"
+  tagline: "{tagline}"
+  description: |
+    {description}
+
+    Key features:
+    {features}
+
+  maker_comment: |
+    {maker_story}
+
+variables:
+  product_name: "Product name"
+  tagline: "Under 60 characters, benefit-driven"
+  description: "Clear product description"
+  features: "Bulleted key features"
+  maker_story: "Personal story behind the product"

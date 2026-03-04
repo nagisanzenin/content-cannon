@@ -1,0 +1,80 @@
+platform_name: linkedin
+display_name: LinkedIn
+
+audience_description: >
+  LinkedIn's audience is primarily professionals, managers, founders, and recruiters.
+  Tech content does well when it combines technical insights with professional
+  storytelling. The audience values career growth, industry trends, and leadership lessons.
+audience_expertise: mixed
+
+tone: professional
+voice_guidelines:
+  - Write in a professional but personable tone
+  - Use first person and share personal experiences
+  - Include line breaks between short paragraphs for readability
+  - Use bullet points for key takeaways
+  - Storytelling format works well (challenge -> action -> result)
+  - Avoid being too casual or too formal
+
+format_type: plain_text
+title_guidelines:
+  - LinkedIn posts don't have separate titles
+  - The first line acts as the hook (like a headline)
+  - Make the first 2-3 lines compelling (this is what shows before "see more")
+body_guidelines:
+  - Hook in the first 2-3 lines (before the fold)
+  - Short paragraphs (1-3 sentences each)
+  - Use line breaks liberally for mobile readability
+  - Include a personal angle or lesson learned
+  - End with a question to drive engagement
+  - 1000-2000 characters is optimal
+max_length: 3000
+
+tag_conventions:
+  - LinkedIn uses hashtags but they're less important than the content
+  - 3-5 relevant hashtags at the end
+recommended_tags:
+  - programming
+  - softwareengineering
+  - opensource
+  - developer
+  - tech
+
+good_examples:
+  - title: "Career lesson post"
+    excerpt: "3 years ago, I almost quit tech. I was burned out, underpaid, and felt like an imposter. Here's what changed everything..."
+    why_it_works: "Emotional hook, relatable struggle, promises transformation"
+  - title: "Project launch"
+    excerpt: "After 6 months of nights and weekends, I'm proud to share what we've been building. It started as a weekend hack and turned into something I use every day."
+    why_it_works: "Personal journey, humble, shows dedication"
+  - title: "Industry insight"
+    excerpt: "The best code I wrote this year was code I deleted. Here are 5 things I learned about simplifying complex systems..."
+    why_it_works: "Counterintuitive hook, actionable insights, specific number"
+
+anti_patterns:
+  - pattern: LinkedIn cringe (humble bragging)
+    example: "I'm so humbled to announce that I've been named top 1% of developers worldwide..."
+    consequence: Eye-rolls, muted, negative comments
+  - pattern: Copy-pasting blog posts without formatting
+    example: Wall of text with no line breaks or structure
+    consequence: Nobody reads it, 0 engagement
+  - pattern: Pure self-promotion without value
+    example: "We just launched our product! Check it out at [link]"
+    consequence: Algorithm buries it, low reach
+
+self_promotion_rules:
+  - Frame launches as stories, not announcements
+  - Share what you learned building it
+  - Include a personal angle
+  - Engage with every comment
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - Tuesday 8-10am EST
+  - Wednesday 8-10am EST
+  - Thursday 8-10am EST
+
+system_prompt_addition: >
+  Write for LinkedIn's professional audience. Use short paragraphs with line breaks.
+  Start with a compelling hook in the first 2 lines. Include a personal angle.
+  End with a question to encourage engagement. No markdown; use plain text with line breaks.

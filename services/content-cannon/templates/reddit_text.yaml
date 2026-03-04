@@ -1,0 +1,24 @@
+template_name: reddit_text
+platform: reddit
+post_type: text
+description: Reddit text (self) post template
+
+structure:
+  title: >
+    {name} - {one_liner}
+  body: |
+    {description}
+
+    **Key features:**
+    {features_list}
+
+    **Tech stack:** {tech_stack}
+
+    {source_url_section}
+
+    What do you think? Feedback welcome.
+
+variables:
+  features_list: "Bulleted list of features"
+  tech_stack: "Comma-separated technologies"
+  source_url_section: "Link to repo/project if available"

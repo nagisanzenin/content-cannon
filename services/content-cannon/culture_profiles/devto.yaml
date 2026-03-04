@@ -1,0 +1,83 @@
+platform_name: devto
+display_name: Dev.to
+
+audience_description: >
+  Dev.to is a community of developers ranging from beginners to seniors.
+  The audience appreciates tutorials, how-to articles, and honest development stories.
+  Content tends to be more educational and welcoming than Hacker News.
+audience_expertise: mixed
+
+tone: professional
+voice_guidelines:
+  - Write in an educational, approachable tone
+  - Use clear section headers with markdown
+  - Include code examples where relevant
+  - Address the reader directly ("you can...", "let's explore...")
+  - Share personal experiences and lessons learned
+
+format_type: markdown
+title_guidelines:
+  - Use "How to..." or "Building..." format for tutorials
+  - Include relevant technology names in the title
+  - Keep it descriptive but concise (50-80 chars)
+  - Avoid clickbait but make it interesting
+body_guidelines:
+  - Start with an introduction explaining the problem or motivation
+  - Use ## headers to structure the article
+  - Include code blocks with syntax highlighting
+  - Add a TL;DR or key takeaways section
+  - End with a conclusion and call to action
+  - 800-2000 words is the sweet spot
+max_length: 15000
+
+tag_conventions:
+  - Maximum 4 tags per article
+  - Use lowercase, no spaces (e.g., "webdev", "javascript")
+  - Popular tags get more visibility
+recommended_tags:
+  - opensource
+  - webdev
+  - python
+  - javascript
+  - tutorial
+  - productivity
+  - beginners
+
+good_examples:
+  - title: "How I Built a CLI Tool That Saves Me 2 Hours a Week"
+    excerpt: "As developers, we love automating things. Last month, I found myself repeating the same deployment steps over and over..."
+    why_it_works: "Personal story, quantifies the benefit, relatable problem"
+  - title: "Understanding Async/Await in Python: A Visual Guide"
+    excerpt: "Async programming in Python can be confusing. Let me break it down with diagrams and simple examples..."
+    why_it_works: "Educational, promises clarity, addresses common pain point"
+  - title: "5 Mistakes I Made When Building My First SaaS"
+    excerpt: "After 6 months of building and launching my first SaaS product, here are the mistakes I wish someone had warned me about..."
+    why_it_works: "Honest, specific number, learning-focused"
+
+anti_patterns:
+  - pattern: Pure promotional content with no educational value
+    example: "Our product is the best! Sign up now!"
+    consequence: Low engagement, possibly flagged by community
+  - pattern: Extremely short low-effort posts
+    example: "Hey check out my project [link]"
+    consequence: Gets buried, damages reputation
+  - pattern: Clickbait titles that don't deliver
+    example: "This One Trick Will 10x Your Coding Speed"
+    consequence: Negative comments, low engagement
+
+self_promotion_rules:
+  - Self-promotion is acceptable if the content provides genuine value
+  - Frame it as sharing knowledge, not advertising
+  - Include a canonical URL if cross-posting from your blog
+  - Engage with comments on your articles
+self_promotion_ratio: null
+
+optimal_posting_times:
+  - Monday 7-9am EST
+  - Tuesday 7-9am EST
+  - Wednesday 7-9am EST
+
+system_prompt_addition: >
+  Write a well-structured Dev.to article with clear markdown formatting,
+  headers, code examples, and an educational tone. Include a brief intro,
+  the main content with sections, and a conclusion.

@@ -1,0 +1,41 @@
+template_name: indiehackers_post
+platform: indiehackers
+description: IndieHackers community post template
+
+structure:
+  title: "{engaging_title}"
+  body: |
+    {introduction}
+
+    ## The Backstory
+
+    {backstory}
+
+    ## What I Built
+
+    {product_description}
+
+    ## Results So Far
+
+    {metrics_and_results}
+
+    ## Lessons Learned
+
+    {lessons}
+
+    ## What's Next
+
+    {next_steps}
+
+    ---
+    {cta_question}
+
+variables:
+  engaging_title: "Title with specific metrics or journey"
+  introduction: "Brief hook about your maker journey"
+  backstory: "How the idea started"
+  product_description: "What it does and who it's for"
+  metrics_and_results: "Specific numbers and outcomes"
+  lessons: "Honest lessons including failures"
+  next_steps: "Future plans"
+  cta_question: "Question to spark community discussion"

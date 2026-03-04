@@ -1,0 +1,19 @@
+# =============================================================================
+# Content Cannon — Local Development Compose
+# =============================================================================
+
+services:
+  content-cannon:
+    build:
+      context: ./services/content-cannon
+      dockerfile: Dockerfile
+    container_name: content-cannon
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - OLLAMA_HOST=${OLLAMA_HOST:-http://host.docker.internal:11434}
+      - CONTENT_CANNON_HOME=/home/cannon/.content-cannon
+    volumes:
+      - ${HOME}/.content-cannon:/home/cannon/.content-cannon:ro
+    # Override entrypoint for interactive dev usage
+    stdin_open: true
+    tty: true

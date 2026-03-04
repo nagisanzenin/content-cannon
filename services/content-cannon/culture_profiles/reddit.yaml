@@ -1,0 +1,72 @@
+platform_name: reddit
+display_name: Reddit
+
+audience_description: >
+  Reddit's programming and tech subreddits are populated by professional developers,
+  hobbyists, and CS students. The audience is technically savvy, skeptical of marketing,
+  and values genuine discussion over self-promotion.
+audience_expertise: advanced
+
+tone: casual
+voice_guidelines:
+  - Write like you're talking to a fellow developer at a meetup
+  - Use first person ("I built...", "I found...")
+  - Be honest about limitations and trade-offs
+  - Avoid marketing speak ("revolutionary", "game-changing", "disruptive")
+  - Show vulnerability ("I'm not sure if this is the best approach...")
+
+format_type: markdown
+title_guidelines:
+  - Be factual and descriptive, not clickbaity
+  - Include the project name and what it does
+  - "Show HN" equivalent does not exist on Reddit; just state what it is
+  - Keep titles under 300 characters
+body_guidelines:
+  - Start with what the thing IS, not why you built it
+  - Include a bullet list of key features
+  - Mention the tech stack
+  - Link to the repo/project
+  - End with an ask ("What do you think?" or "Feedback welcome")
+max_length: 40000
+
+tag_conventions:
+  - Reddit uses "flair" not tags; set flair if subreddit requires it
+recommended_tags: []
+
+good_examples:
+  - title: "I built a terminal-based Spotify client in Rust"
+    excerpt: "I've been working on spotify-tui for the past few months. It lets you browse, search, and play music from Spotify right in your terminal..."
+    why_it_works: "Clear title, first person, honest about what it is, shows the tool"
+  - title: "pg_stat_monitor: a PostgreSQL query performance monitoring tool"
+    excerpt: "We just released pg_stat_monitor 2.0. It extends pg_stat_statements with histograms, query plans, and real-time tracking..."
+    why_it_works: "Factual title, explains what's new, provides context"
+  - title: "After 2 years, I finally released my game engine written in C"
+    excerpt: "It started as a learning project but grew into something I'm actually proud of. Here's what I learned..."
+    why_it_works: "Personal story, shows journey, humble tone"
+
+anti_patterns:
+  - pattern: Overly promotional titles
+    example: "Check out our AMAZING new framework that REVOLUTIONIZES web development!"
+    consequence: Downvoted to oblivion, possibly removed
+  - pattern: No engagement with comments
+    example: Posting and disappearing without answering questions
+    consequence: Flagged as spam, future posts may be auto-removed
+  - pattern: Reposting the same thing across many subreddits
+    example: Posting identical content to 10 subreddits simultaneously
+    consequence: Shadow-banned or reported for spam
+
+self_promotion_rules:
+  - Reddit's guideline is 10:1 ratio (10 non-promotional posts per 1 self-promotion)
+  - Always disclose if you're the creator
+  - Engage genuinely in comments
+  - Post to relevant subreddits only
+self_promotion_ratio: "10:1"
+
+optimal_posting_times:
+  - Tuesday 9-11am EST
+  - Wednesday 9-11am EST
+  - Thursday 9-11am EST
+
+system_prompt_addition: >
+  Write as if you're a developer sharing something you built with fellow developers.
+  Be conversational, honest, and avoid any marketing language.

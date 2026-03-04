@@ -1,0 +1,37 @@
+template_name: medium_article
+platform: medium
+description: Medium article template
+
+structure:
+  title: "{title}"
+  body: |
+    {hook_paragraph}
+
+    ---
+
+    {story_section}
+
+    ## What I Built
+
+    {product_description}
+
+    ## Key Lessons
+
+    {lessons_learned}
+
+    ## What's Next
+
+    {future_plans}
+
+    ---
+
+    *{canonical_note}*
+
+variables:
+  title: "Engaging title with personal angle"
+  hook_paragraph: "Strong opening that draws the reader in"
+  story_section: "The narrative behind the project"
+  product_description: "Clear explanation of what it does"
+  lessons_learned: "Numbered or bulleted key insights"
+  future_plans: "What comes next"
+  canonical_note: "Cross-posting attribution"

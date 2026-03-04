@@ -1,0 +1,37 @@
+template_name: devto_article
+platform: devto
+description: Dev.to article template
+
+structure:
+  title: >
+    {title_format}: {name}
+  body: |
+    ## What is {name}?
+
+    {description}
+
+    ## Key Features
+
+    {features_list}
+
+    ## Getting Started
+
+    {getting_started}
+
+    ## Tech Stack
+
+    {tech_stack_section}
+
+    ## Conclusion
+
+    {conclusion}
+
+    {canonical_section}
+
+variables:
+  title_format: "How I Built / Introducing / Building"
+  features_list: "Bulleted features with brief descriptions"
+  getting_started: "Quick start instructions or link"
+  tech_stack_section: "Technologies used with brief explanation"
+  conclusion: "Summary and call to action"
+  canonical_section: "Canonical URL link if cross-posting"

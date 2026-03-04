@@ -1,0 +1,193 @@
+# Content Cannon — Default Configuration
+# Location: ~/.content-cannon/config.yaml
+#
+# This file is created by: content-cannon config init
+# Edit this file to customize your setup.
+# All fields have sensible defaults — only override what you need.
+
+# ──────────────────────────────────────────────────────────────────
+# LLM Provider Configuration
+# ──────────────────────────────────────────────────────────────────
+llm:
+  # Provider: "claude" (cloud, best quality) or "ollama" (local, offline)
+  provider: claude
+
+  # Model identifier
+  # Claude models: claude-sonnet-4-20250514, claude-opus-4-20250514
+  # Ollama models: llama3.1:8b, llama3.1:70b, mistral, codellama
+  model: claude-sonnet-4-20250514
+
+  # Generation temperature (0.0 = deterministic, 1.0 = creative)
+  temperature: 0.7
+
+  # Maximum tokens per generation call
+  max_tokens: 4096
+
+  # Ollama server URL (only used when provider is "ollama")
+  ollama_host: http://localhost:11434
+
+# ──────────────────────────────────────────────────────────────────
+# Publishing Behavior
+# ──────────────────────────────────────────────────────────────────
+publishing:
+  # Publish to all platforms in parallel (recommended)
+  parallel: true
+
+  # Max concurrent browser adapters (limits memory usage)
+  # Browser adapters (HN, Product Hunt, Lobsters, IndieHackers) use Playwright
+  max_browser_concurrency: 2
+
+  # Prompt for confirmation before publishing
+  confirm_before_publish: true
+
+  # Save campaign records after each publish
+  save_campaigns: true
+
+  # Run browser adapters with visible browser window (for debugging)
+  headed_browser: false
+
+# ──────────────────────────────────────────────────────────────────
+# Default canonical URL (optional)
+# Set this if all your content originates from one source
+# ──────────────────────────────────────────────────────────────────
+# default_canonical_url: https://myblog.com/my-post
+
+# ──────────────────────────────────────────────────────────────────
+# Data directory (where campaigns, credentials, browser state live)
+# ──────────────────────────────────────────────────────────────────
+data_dir: ~/.content-cannon
+
+# ──────────────────────────────────────────────────────────────────
+# Platform Configuration
+#
+# Each platform can be independently enabled/disabled and configured.
+# Credentials are managed separately via: content-cannon auth add <platform>
+# ──────────────────────────────────────────────────────────────────
+platforms:
+
+  # ── Reddit ─────────────────────────────────────────────────────
+  # API adapter using PRAW
+  # Auth: OAuth2 app (reddit.com/prefs/apps)
+  # Rate limit: 60 requests/minute
+  reddit:
+    enabled: true
+    settings:
+      # Subreddits to post to (one post per subreddit)
+      subreddits:
+        - programming
+        - SideProject
+      # Post type: "text" (self post with body) or "link" (URL only)
+      post_type: text
+      # Optional: post flair (must match subreddit's available flairs)
+      # flair: "Show & Tell"
+    # Optional: override max content length
+    # max_length: 40000
+    # Optional: delay between subreddit posts (seconds)
+    delay_seconds: 2.0
+
+  # ── Dev.to ─────────────────────────────────────────────────────
+  # API adapter (REST)
+  # Auth: API key (dev.to/settings/extensions)
+  devto:
+    enabled: true
+    settings:
+      # Article tags (max 4 per Dev.to rules)
+      tags:
+        - opensource
+        - productivity
+        - python
+      # Optional: article series name
+      # series: "Building in Public"
+      # Publish immediately (true) or save as draft (false)
+      published: true
+    canonical_url_enabled: true
+
+  # ── Twitter/X ──────────────────────────────────────────────────
+  # API adapter (v2)
+  # Auth: OAuth 1.0a with read+write
+  # Free tier: 1,500 tweets/month
+  twitter:
+    enabled: true
+    settings:
+      # Auto-create thread if content exceeds 280 chars
+      thread: true
+      # Include hashtags in tweets
+      include_hashtags: false
+      # Include project link in final tweet
+      include_link: true
+
+  # ── LinkedIn ───────────────────────────────────────────────────
+  # API adapter (REST)
+  # Auth: OAuth 2.0 with w_member_social scope
+  linkedin:
+    enabled: true
+    settings:
+      # Post visibility: "PUBLIC" or "CONNECTIONS"
+      visibility: PUBLIC
+
+  # ── Hashnode ───────────────────────────────────────────────────
+  # API adapter (GraphQL)
+  # Auth: Personal Access Token
+  hashnode:
+    enabled: true
+    settings:
+      # Publication ID (can also be set in credentials)
+      # publication_id: "your-publication-id"
+      # Include table of contents in articles
+      enable_table_of_contents: true
+    canonical_url_enabled: true
+
+  # ── Medium ─────────────────────────────────────────────────────
+  # API adapter (REST — legacy, limited)
+  # Auth: Integration token (no longer issued to new users)
+  # Consider using browser automation or import-from-URL instead
+  medium:
+    enabled: false
+    settings:
+      # Publish status: "public", "draft", or "unlisted"
+      publish_status: draft
+      tags:
+        - programming
+        - software-development
+
+  # ── Hacker News ────────────────────────────────────────────────
+  # Browser adapter (Playwright)
+  # Auth: Username + password (cookie-based session)
+  # IMPORTANT: HN is extremely anti-shill. Use sparingly.
+  hn:
+    enabled: true
+    settings:
+      # Submission type:
+      #   "show" - "Show HN: Title" format (for launches/projects)
+      #   "link" - Regular link submission
+      #   "ask" - "Ask HN: Title" format (for questions)
+      submission_type: show
+
+  # ── Product Hunt ───────────────────────────────────────────────
+  # Browser adapter (Playwright)
+  # Auth: Email + password
+  # NOTE: Full launches require manual setup. This adapter helps
+  #       prepare launch content (tagline, description, maker comment).
+  producthunt:
+    enabled: false
+    settings:
+      tagline_max_length: 60
+
+  # ── Lobsters ───────────────────────────────────────────────────
+  # Browser adapter (Playwright)
+  # Auth: Email + password (invite-only community)
+  # NOTE: You must have a Lobsters account (invite-only).
+  lobsters:
+    enabled: false
+    settings:
+      # Lobsters tags (must be valid Lobsters tags)
+      tags: []
+
+  # ── IndieHackers ───────────────────────────────────────────────
+  # Browser adapter (Playwright)
+  # Auth: Email + password
+  indiehackers:
+    enabled: false
+    settings:
+      # Optional: specific group to post in
+      # group: "build-in-public"
